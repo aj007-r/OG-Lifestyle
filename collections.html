@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OG Lifestyle — Gen Z Clothing</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="HOME.CSS">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">OG</div>
+        <div class="brand-text">
+          <div class="brand-name">OG Lifestyle</div>
+          <div class="brand-sub">Gen Z • Streetwear • College Project</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="HOME.HTML">Collections</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button id="cartBtn" class="cart-btn">Cart <span id="cartCount" class="cart-count">0</span></button></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+
+   
+  </header>
+
+  <main>
+   <!-- Collections -->
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Collections</h2>
+          <p class="muted">Limited stock — grab yours</p>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <!-- Product card (copy to add more) -->
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=1200&auto=format&fit=crop" alt="Oversized Tee"></div>
+            <h3>OG Oversized Tee</h3>
+            <div class="muted small">Soft cotton, boxy fit</div>
+            <div class="product-footer">
+              <div class="price">₹799</div>
+              <button class="btn add-cart" data-name="OG Oversized Tee" data-price="799">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878892-0fa1b8c9a5b3?q=80&w=1200&auto=format&fit=crop" alt="Hoodie"></div>
+            <h3>OG Hoodie — Neon Edge</h3>
+            <div class="muted small">Cozy fleece, neon piping</div>
+            <div class="product-footer">
+              <div class="price">₹1499</div>
+              <button class="btn add-cart" data-name="OG Hoodie — Neon Edge" data-price="1499">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878863-1a2f6a8c9d1a?q=80&w=1200&auto=format&fit=crop" alt="Cap"></div>
+            <h3>OG Block Cap</h3>
+            <div class="muted small">Adjustable, embroidered logo</div>
+            <div class="product-footer">
+              <div class="price">₹399</div>
+              <button class="btn add-cart" data-name="OG Block Cap" data-price="399">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1200&auto=format&fit=crop" alt="Sneakers"></div>
+            <h3>OG Campus Runner</h3>
+            <div class="muted small">Lightweight campus sneakers</div>
+            <div class="product-footer">
+              <div class="price">₹2499</div>
+              <button class="btn add-cart" data-name="OG Campus Runner" data-price="2499">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+     <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Collections</h2>
+          <p class="muted">Limited stock — grab yours</p>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <!-- Product card (copy to add more) -->
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=1200&auto=format&fit=crop" alt="Oversized Tee"></div>
+            <h3>OG Oversized Tee</h3>
+            <div class="muted small">Soft cotton, boxy fit</div>
+            <div class="product-footer">
+              <div class="price">₹799</div>
+              <button class="btn add-cart" data-name="OG Oversized Tee" data-price="799">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878892-0fa1b8c9a5b3?q=80&w=1200&auto=format&fit=crop" alt="Hoodie"></div>
+            <h3>OG Hoodie — Neon Edge</h3>
+            <div class="muted small">Cozy fleece, neon piping</div>
+            <div class="product-footer">
+              <div class="price">₹1499</div>
+              <button class="btn add-cart" data-name="OG Hoodie — Neon Edge" data-price="1499">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878863-1a2f6a8c9d1a?q=80&w=1200&auto=format&fit=crop" alt="Cap"></div>
+            <h3>OG Block Cap</h3>
+            <div class="muted small">Adjustable, embroidered logo</div>
+            <div class="product-footer">
+              <div class="price">₹399</div>
+              <button class="btn add-cart" data-name="OG Block Cap" data-price="399">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1200&auto=format&fit=crop" alt="Sneakers"></div>
+            <h3>OG Campus Runner</h3>
+            <div class="muted small">Lightweight campus sneakers</div>
+            <div class="product-footer">
+              <div class="price">₹2499</div>
+              <button class="btn add-cart" data-name="OG Campus Runner" data-price="2499">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+     <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Collections</h2>
+          <p class="muted">Limited stock — grab yours</p>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <!-- Product card (copy to add more) -->
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=1200&auto=format&fit=crop" alt="Oversized Tee"></div>
+            <h3>OG Oversized Tee</h3>
+            <div class="muted small">Soft cotton, boxy fit</div>
+            <div class="product-footer">
+              <div class="price">₹799</div>
+              <button class="btn add-cart" data-name="OG Oversized Tee" data-price="799">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878892-0fa1b8c9a5b3?q=80&w=1200&auto=format&fit=crop" alt="Hoodie"></div>
+            <h3>OG Hoodie — Neon Edge</h3>
+            <div class="muted small">Cozy fleece, neon piping</div>
+            <div class="product-footer">
+              <div class="price">₹1499</div>
+              <button class="btn add-cart" data-name="OG Hoodie — Neon Edge" data-price="1499">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878863-1a2f6a8c9d1a?q=80&w=1200&auto=format&fit=crop" alt="Cap"></div>
+            <h3>OG Block Cap</h3>
+            <div class="muted small">Adjustable, embroidered logo</div>
+            <div class="product-footer">
+              <div class="price">₹399</div>
+              <button class="btn add-cart" data-name="OG Block Cap" data-price="399">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1200&auto=format&fit=crop" alt="Sneakers"></div>
+            <h3>OG Campus Runner</h3>
+            <div class="muted small">Lightweight campus sneakers</div>
+            <div class="product-footer">
+              <div class="price">₹2499</div>
+              <button class="btn add-cart" data-name="OG Campus Runner" data-price="2499">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+     <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Collections</h2>
+          <p class="muted">Limited stock — grab yours</p>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <!-- Product card (copy to add more) -->
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=1200&auto=format&fit=crop" alt="Oversized Tee"></div>
+            <h3>OG Oversized Tee</h3>
+            <div class="muted small">Soft cotton, boxy fit</div>
+            <div class="product-footer">
+              <div class="price">₹799</div>
+              <button class="btn add-cart" data-name="OG Oversized Tee" data-price="799">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878892-0fa1b8c9a5b3?q=80&w=1200&auto=format&fit=crop" alt="Hoodie"></div>
+            <h3>OG Hoodie — Neon Edge</h3>
+            <div class="muted small">Cozy fleece, neon piping</div>
+            <div class="product-footer">
+              <div class="price">₹1499</div>
+              <button class="btn add-cart" data-name="OG Hoodie — Neon Edge" data-price="1499">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878863-1a2f6a8c9d1a?q=80&w=1200&auto=format&fit=crop" alt="Cap"></div>
+            <h3>OG Block Cap</h3>
+            <div class="muted small">Adjustable, embroidered logo</div>
+            <div class="product-footer">
+              <div class="price">₹399</div>
+              <button class="btn add-cart" data-name="OG Block Cap" data-price="399">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1200&auto=format&fit=crop" alt="Sneakers"></div>
+            <h3>OG Campus Runner</h3>
+            <div class="muted small">Lightweight campus sneakers</div>
+            <div class="product-footer">
+              <div class="price">₹2499</div>
+              <button class="btn add-cart" data-name="OG Campus Runner" data-price="2499">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+     <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Collections</h2>
+          <p class="muted">Limited stock — grab yours</p>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <!-- Product card (copy to add more) -->
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=1200&auto=format&fit=crop" alt="Oversized Tee"></div>
+            <h3>OG Oversized Tee</h3>
+            <div class="muted small">Soft cotton, boxy fit</div>
+            <div class="product-footer">
+              <div class="price">₹799</div>
+              <button class="btn add-cart" data-name="OG Oversized Tee" data-price="799">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878892-0fa1b8c9a5b3?q=80&w=1200&auto=format&fit=crop" alt="Hoodie"></div>
+            <h3>OG Hoodie — Neon Edge</h3>
+            <div class="muted small">Cozy fleece, neon piping</div>
+            <div class="product-footer">
+              <div class="price">₹1499</div>
+              <button class="btn add-cart" data-name="OG Hoodie — Neon Edge" data-price="1499">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878863-1a2f6a8c9d1a?q=80&w=1200&auto=format&fit=crop" alt="Cap"></div>
+            <h3>OG Block Cap</h3>
+            <div class="muted small">Adjustable, embroidered logo</div>
+            <div class="product-footer">
+              <div class="price">₹399</div>
+              <button class="btn add-cart" data-name="OG Block Cap" data-price="399">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1200&auto=format&fit=crop" alt="Sneakers"></div>
+            <h3>OG Campus Runner</h3>
+            <div class="muted small">Lightweight campus sneakers</div>
+            <div class="product-footer">
+              <div class="price">₹2499</div>
+              <button class="btn add-cart" data-name="OG Campus Runner" data-price="2499">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+     <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Collections</h2>
+          <p class="muted">Limited stock — grab yours</p>
+        </div>
+
+        <div class="products-grid" id="productGrid">
+          <!-- Product card (copy to add more) -->
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=1200&auto=format&fit=crop" alt="Oversized Tee"></div>
+            <h3>OG Oversized Tee</h3>
+            <div class="muted small">Soft cotton, boxy fit</div>
+            <div class="product-footer">
+              <div class="price">₹799</div>
+              <button class="btn add-cart" data-name="OG Oversized Tee" data-price="799">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878892-0fa1b8c9a5b3?q=80&w=1200&auto=format&fit=crop" alt="Hoodie"></div>
+            <h3>OG Hoodie — Neon Edge</h3>
+            <div class="muted small">Cozy fleece, neon piping</div>
+            <div class="product-footer">
+              <div class="price">₹1499</div>
+              <button class="btn add-cart" data-name="OG Hoodie — Neon Edge" data-price="1499">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1520975878863-1a2f6a8c9d1a?q=80&w=1200&auto=format&fit=crop" alt="Cap"></div>
+            <h3>OG Block Cap</h3>
+            <div class="muted small">Adjustable, embroidered logo</div>
+            <div class="product-footer">
+              <div class="price">₹399</div>
+              <button class="btn add-cart" data-name="OG Block Cap" data-price="399">Add</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1200&auto=format&fit=crop" alt="Sneakers"></div>
+            <h3>OG Campus Runner</h3>
+            <div class="muted small">Lightweight campus sneakers</div>
+            <div class="product-footer">
+              <div class="price">₹2499</div>
+              <button class="btn add-cart" data-name="OG Campus Runner" data-price="2499">Add</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About + Subscribe -->
+    <section id="about" class="section about-section">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h3>About OG Lifestyle</h3>
+          <p class="muted">OG Lifestyle started on campus — clothes for Gen Z: bold, comfy and conscious. This demo is for college projects and showcases a modern storefront UI.</p>
+
+          <div class="subscribe">
+            <input id="emailInput" type="email" placeholder="Enter your email for drops">
+            <button id="subscribeBtn" class="btn primary">Subscribe</button>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1520975915006-16f2e1ec21c2?q=80&w=900&auto=format&fit=crop" alt="About OG">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h3>Contact & Collaborations</h3>
+        <p class="muted">Demo email: <strong>aakash@example.com</strong> — replace with your real contact when publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart modal -->
+  <div id="cartModal" class="cart-modal" aria-hidden="true">
+    <div class="cart-inner">
+      <div class="cart-head">
+        <strong>Your Cart</strong>
+        <button id="closeCart" class="close-cart" aria-label="Close">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-total-row">
+        <div class="muted">Total:</div>
+        <div id="cartTotal" class="cart-total">₹0</div>
+      </div>
+      <div class="cart-actions">
+        <button id="checkoutBtn" class="btn primary">Checkout</button>
+        <button id="clearCart" class="btn ghost">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — My Website</title>
+  <link rel="stylesheet" href="LOGIN.CSS" />
+</head>
+<body>
+  <main class="container" role="main">
+    <div class="header">
+      <div class="brand">OG Lifestyle</div>
+      <div class="h1">Welcome back</div>
+      <div class="lead">Sign in to continue to your account</div>
+    </div>
+
+    <form id="loginForm" onsubmit="return handleLogin(event)">
+      <div class="form-group">
+        <label for="login-username">Username or Email</label>
+        <input id="login-username" class="input" name="username" type="text" placeholder="e.g. aakash" required />
+      </div>
+
+      <div class="form-group">
+        <label for="login-password">Password</label>
+        <div class="row">
+          <input id="login-password" class="input" name="password" type="password" placeholder="Your password" required />
+          <button type="button" class="btn ghost" onclick="togglePassword('login-password')" aria-label="Show password">Show</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <div class="small"><label><input id="remember" type="checkbox" /> Remember me</label></div>
+        <a class="small" href="#">Forgot?</a>
+      </div>
+
+      <div style="margin-top:12px;">
+        <button class="btn"  href="HOME.HTML" >Login</button>
+        <a class="btn ghost" href="SINAUP.HTML" style="margin-left:8px; text-decoration:none; display:inline-block;">Sign up</a>
+      </div>
+    </form>
+
+    <div class="footer">
+      <div class="small">Don't have an account? <a href="SINAUP.HTML">Create one</a></div>
+    </div>
+  </main>
+
+  <script>
+    function togglePassword(id){
+      const el = document.getElementById(id);
+      if(!el) return;
+      if(el.type === 'password'){ el.type='text'; }
+      else el.type='password';
+    }
+
+    function handleLogin(e){
+      e.preventDefault();
+      const username = document.getElementById('login-username').value.trim();
+      const password = document.getElementById('login-password').value;
+
+      // Simple client-side validation
+      if(username.length < 2){ alert('Enter a valid username or email'); return false; }
+      if(password.length < 4){ alert('Password too short'); return false; }
+
+      // TODO: replace with real authentication (send to server)
+      alert('Logged in (demo). Username: ' + username);
+      return false;
+    }
+  </script>
+</body>
+</html>
